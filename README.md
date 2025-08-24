@@ -67,4 +67,4 @@ export default tseslint.config([
   },
 ])
 ```
-# A-eye-capture-frontend
+
