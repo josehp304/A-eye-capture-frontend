@@ -1,5 +1,5 @@
 import { useSecurityData } from './hooks/useSecurityData';
-import VideoStream from './components/VideoStream';
+// import VideoStream from './components/VideoStream';
 import StatusPanel from './components/StatusPanel';
 import AIInsights from './components/AIInsights';
 import ControlPanel from './components/ControlPanel';
